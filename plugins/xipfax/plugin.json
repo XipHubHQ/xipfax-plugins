@@ -41,6 +41,7 @@
         "logo": "./assets/icon.png"
       },
       "review": {
+        "demo_recording_url": "https://www.youtube.com/watch?v=R1BJf1pzK0U",
         "test_cases": {
           "positive": [
             {
